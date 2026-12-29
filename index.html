@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Кафе Ваніль — кава та десерти у Кропивницькому</title>
+
+<meta name="description" content="Кафе Ваніль у Кропивницькому. Ароматна кава, смачні десерти та затишна атмосфера. Перегляньте наше меню.">
+</head>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:title" content="Кафе Ваніль">
+
+<meta property="og:description" content="Відчуй смак кожного моменту. Кава, десерти та затишна атмосфера.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:locale" content="uk_UA">
+<body>
+
+    <!-- Навигация -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Ваніль ☕</div>
+
+            <button type="button" class="burger" aria-label="Відкрити меню" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Головна</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                КАФЕ В КРОПИВНИЦЬКОМУ
+            </span>
+
+            <h1>
+                Відчуй смак<br>
+                кожного моменту.
+            </h1>
+
+            <p>
+                Ароматна кава, вишукані десерти
+                та атмосфера, до якої хочеться повертатися.
+            </p>
+
+            <a href="#menu" class="hero-button">
+                Переглянути меню →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="coffee.jpg" alt="Ароматна кава">
+        </div>
+
+    </section>
+
+
+    <!-- О кафе -->
+    <section class="about" id="about">
+
+        <div class="about-text">
+            <h2>Про наше кафе</h2>
+
+            <p>
+                Кафе «Ваніль» — це місце, де ароматна кава,
+                смачні десерти та затишна атмосфера
+                створюють особливий настрій.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="coffee.jpg" alt="Ароматна кава в кафе Ваніль">
+        </div>
+
+    </section>
+
+
+    <!-- Преимущества -->
+    <section class="advantages">
+
+        <h2>Наші переваги</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>☕ Якісна кава</h3>
+                <p>Використовуємо добірні кавові зерна.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍰 Смачні десерти</h3>
+                <p>Готуємо десерти за особливими рецептами.</p>
+            </div>
+
+            <div class="card">
+                <h3>✨ Затишна атмосфера</h3>
+                <p>Створюємо місце для приємного відпочинку.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Меню кафе -->
+    <section class="menu" id="menu">
+
+        <h2>Наше меню</h2>
+
+        <!-- Кнопки фильтрации -->
+        <div class="menu-filters">
+
+            <button type="button" class="filter-btn active" data-filter="all">
+                Усі напої
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="black">
+                Чорна кава
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="milk">
+                З молоком
+            </button>
+
+        </div>
+
+
+        <!-- Карточки напитков -->
+        <div class="menu-grid">
+
+            <!-- Эспрессо -->
+            <div class="menu-card" data-category="black">
+                <img src="images/espresso.jpg" alt="Еспресо">
+                <h3>Еспресо</h3>
+                <p>35 грн</p>
+            </div>
+
+            <!-- Капучино -->
+            <div class="menu-card" data-category="milk">
+                <img src="images/capuccino.jpg" alt="Капучино">
+                <h3>Капучино</h3>
+                <p>45 грн</p>
+            </div>
+
+            <!-- Латте -->
+            <div class="menu-card" data-category="milk">
+                <img src="images/latte.jpg" alt="Лате">
+                <h3>Лате</h3>
+                <p>75 грн</p>
+            </div>
+
+            <!-- Американо -->
+            <div class="menu-card" data-category="black">
+                <img src="images/americano.jpg" alt="Американо">
+                <h3>Американо</h3>
+                <p>45 грн</p>
+            </div>
+
+            <!-- Американо с молоком -->
+            <div class="menu-card" data-category="milk">
+                <img src="images/americano-milk.jpg" alt="Американо з молоком">
+                <h3>Американо з молоком</h3>
+                <p>55 грн</p>
+            </div>
+
+            <!-- Раф -->
+            <div class="menu-card" data-category="milk">
+                <img src="images/raf.jpg" alt="Раф">
+                <h3>Раф</h3>
+                <p>85 грн</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Нижняя часть сайта -->
+    
+<!-- Форма обратной связи -->
+<section class="feedback" id="feedback">
+
+    <h2>Зв'яжіться з нами</h2>
+
+    <p class="feedback-subtitle">
+        Маєте запитання? Будемо раді допомогти!
+    </p>
+
+    <form class="contact-form" id="contact-form">
+
+        <div class="form-group">
+            <label for="name">Ваше ім'я</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Введіть ваше ім'я"
+                autocomplete="name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Номер телефону</label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+380 XX XXX XX XX"
+                autocomplete="tel"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="message">Ваше повідомлення</label>
+
+            <textarea
+                id="message"
+                name="message"
+                placeholder="Напишіть ваше повідомлення..."
+                rows="5"
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Надіслати повідомлення →
+        </button>
+
+        <p id="form-status" role="status"></p>
+
+    </form>
+
+</section>
+
+
+    <footer class="footer" id="contacts">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>Ваніль ☕</h2>
+                <p>Кава. Десерти. Атмосфера.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Контакти</h3>
+                <p>📍 м. Кропивницький</p>
+                <p>📞 +380 XX XXX XX XX</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Графік роботи</h3>
+                <p>09:00 – 21:00</p>
+                <p>Instagram</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Ваніль. Усі права захищені.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- Подключение JavaScript -->
+    <dialog class="modal" id="drink-modal">
+
+    <button type="button" class="modal-close"
+            aria-label="Закрити вікно">
+        ×
+    </button>
+
+    <img id="modal-image" src="" alt="">
+
+    <h2 id="modal-title"></h2>
+
+    <p id="modal-description"></p>
+
+    <p id="modal-price"></p>
+
+</dialog>
+    <script src="script.js"></script>
+
+</body>
+</html>
